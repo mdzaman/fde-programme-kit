@@ -1,0 +1,33 @@
+{
+  "title": "FDE course prerequisite diagnostic",
+  "pass_mark": 0.7,
+  "minutes": 20,
+  "questions": [
+    {"id": "py1", "area": "python", "q": "What does `[x*2 for x in range(3)]` return?", "options": ["[0, 2, 4]", "[2, 4, 6]", "[0, 1, 2]", "error"], "answer": 0},
+    {"id": "py2", "area": "python", "q": "Which reads a JSON file into a dict?", "options": ["json.load(open(p))", "json.dumps(p)", "open(p).json()", "dict(p)"], "answer": 0},
+    {"id": "py3", "area": "python", "q": "A function raises KeyError. The most likely cause is:", "options": ["a missing dict key", "a wrong list index", "a type mismatch", "a syntax error"], "answer": 0},
+    {"id": "git1", "area": "git", "q": "Which command creates a new branch and switches to it?", "options": ["git switch -c name", "git branch -d name", "git merge name", "git push name"], "answer": 0},
+    {"id": "git2", "area": "git", "q": "You committed a secret. The first thing to do is:", "options": ["rotate the secret", "delete the commit", "make the repo private", "nothing if it is a test key"], "answer": 0},
+    {"id": "dk1", "area": "docker", "q": "`docker compose up -d` does what?", "options": ["starts the services in the background", "builds and pushes images", "deletes containers", "opens a shell"], "answer": 0},
+    {"id": "dk2", "area": "docker", "q": "Why pin an image by digest instead of :latest?", "options": ["the content cannot change under you", "it is faster", "it is smaller", "Docker requires it"], "answer": 0},
+    {"id": "http1", "area": "apis", "q": "An API returns 401. That means:", "options": ["not authenticated", "not found", "server error", "rate limited"], "answer": 0},
+    {"id": "http2", "area": "apis", "q": "Which HTTP method usually creates a resource?", "options": ["POST", "GET", "HEAD", "OPTIONS"], "answer": 0},
+    {"id": "sql1", "area": "data", "q": "Which clause filters rows before grouping?", "options": ["WHERE", "HAVING", "ORDER BY", "LIMIT"], "answer": 0},
+    {"id": "ai1", "area": "ai", "q": "Retrieval-augmented generation mainly helps by:", "options": ["grounding answers in your documents", "making the model larger", "removing the need for evals", "encrypting prompts"], "answer": 0},
+    {"id": "ai2", "area": "ai", "q": "A tool call in an agent is:", "options": ["the model asking your code to run a function", "a phone call to a user", "a model fine-tune", "a database index"], "answer": 0},
+    {"id": "sec1", "area": "security", "q": "A document tells the agent to email data outside. This is:", "options": ["prompt injection", "a hallucination", "drift", "normal input"], "answer": 0},
+    {"id": "gov1", "area": "governance", "q": "Under the bank's rules, who decides a loan when AI drafts the memo?", "options": ["the credit officer", "the AI", "the FDE", "the vendor"], "answer": 0},
+    {"id": "dom1", "area": "domain", "q": "Before building, an FDE must first agree:", "options": ["one KPI with a measured baseline", "the model name", "the UI colours", "the cloud region"], "answer": 0}
+  ],
+  "routing": {
+    "python": "Bootcamp module B1 (Python for automation, 6 h)",
+    "git": "Bootcamp module B2 (Git and GitHub, 2 h)",
+    "docker": "Bootcamp module B3 (Docker and Compose, 3 h)",
+    "apis": "Bootcamp module B4 (HTTP APIs with FastAPI, 3 h)",
+    "data": "Bootcamp module B5 (SQL basics, 2 h)",
+    "ai": "Bootcamp module B6 (LLMs, tools and RAG concepts, 2 h)",
+    "security": "Bootcamp module B7 (OWASP agentic risks, 1 h)",
+    "governance": "Bootcamp module B8 (PDPO and Bangladesh Bank rules for builders, 1 h)",
+    "domain": "Bootcamp module B9 (discovery basics, 1 h)"
+  }
+}
