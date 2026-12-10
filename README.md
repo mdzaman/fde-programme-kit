@@ -8,7 +8,7 @@ independent assessment, governance packs, business templates, operations and cou
 |---|---|
 | `00_programme/` | 12-week plan and the evidence each gate needs |
 | `01_prerequisites/` | 20-minute diagnostic (`score.py` routes to bootcamp modules) and the bootcamp |
-| `02_discovery/` | Interview guide, four role-play personas with hidden facts, decomposition worksheet |
+| `02_discovery/` | Industry research method (12 lenses), interview guide, four role-play personas with hidden facts, decomposition worksheet |
 | `03_assessment/` | Assessor rubric, evidence checklist, three unseen independent tasks, teach-back, certification |
 | `04_governance/` | Model validation pack, algorithmic impact assessment, PDPO DPIA, security review checklist |
 | `05_business/` | SOW, DPA outline, estimation and pricing, proposal, freelancing from Bangladesh, first client |
@@ -35,6 +35,7 @@ Companion repos: `fde-day-labs` (course day code) and `fde-depth-labs` (weeks 1â
 - [01_prerequisites/score.py](https://github.com/mdzaman/fde-programme-kit/blob/main/01_prerequisites/score.py)
 
 **[02_discovery/](https://github.com/mdzaman/fde-programme-kit/tree/main/02_discovery)**
+- [02_discovery/industry_research.md](https://github.com/mdzaman/fde-programme-kit/blob/main/02_discovery/industry_research.md)
 - [02_discovery/discovery-interview-guide.md](https://github.com/mdzaman/fde-programme-kit/blob/main/02_discovery/discovery-interview-guide.md)
 - [02_discovery/roleplay-personas.md](https://github.com/mdzaman/fde-programme-kit/blob/main/02_discovery/roleplay-personas.md)
 - [02_discovery/technical-decomposition-worksheet.md](https://github.com/mdzaman/fde-programme-kit/blob/main/02_discovery/technical-decomposition-worksheet.md)

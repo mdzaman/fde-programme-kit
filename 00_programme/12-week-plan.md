@@ -8,8 +8,8 @@ production depth and an independent check. Each phase ends at a gate with eviden
 | Pre-course | −2 to 0 | 4–6 h | Diagnostic; bootcamp for anyone below the bar | G0 · Ready |
 | Course day | 0 | 8 h | All nine labs; blueprint and enterprise stack built | G1 · Built once |
 | Depth labs | 1–4 | 6–8 h | fde-depth-labs weeks 1–4, one lab review per week | G2 · Production basics |
-| Shadow engagement | 5–8 | 50% of role | Paired with a senior FDE on a real internal use case | G3 · Engagement with support |
-| Independent engagement | 9–12 | 50–100% of role | Leads a second use case alone; senior only reviews | G4 · Independent |
+| Shadow engagement | 5–8 | 50% of role | Industry research for the client's sector (week 5), then paired with a senior FDE on a real internal use case | G3 · Engagement with support |
+| Independent engagement | 9–12 | 50–100% of role | Researches a new sector alone, then leads a second use case; senior only reviews | G4 · Independent |
 | Certification | 12 | 2 h | Assessor reviews evidence, independent task and teach-back | Practitioner FDE |
 
 ## Weekly rhythm (weeks 1–12)
@@ -27,3 +27,8 @@ production depth and an independent check. Each phase ends at a gate with eviden
 Pick workflows with a measurable baseline, read-only data access available within two weeks,
 a named business owner, and tier 1 or tier 2 risk. Avoid credit decisions and customer-facing
 autonomy for the first independent engagement.
+
+## Industry research in every engagement
+Before any discovery interview, the learner completes `02_discovery/industry_research.md`
+for the client's sector: 12 lenses with sources, scored opportunities and hypotheses.
+The senior FDE reviews it in the week-5 clinic; in weeks 9–12 the learner does it alone.
